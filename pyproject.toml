@@ -25,5 +25,8 @@ dev = [
     "pytest-mock>=3.12.0",
 ]
 
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
 [project.scripts]
 castdash = "castdash.cli:app"
