@@ -1,0 +1,15 @@
+# castdash dashboard rotation config
+device: "Living Room TV"  # Device name from 'castdash discover', or IP address
+interval: 30              # Seconds between dashboard rotations
+mode: auto                # auto | url | render
+
+dashboards:
+  - url: "https://grafana.local/d/abc"
+    name: "Server Metrics"
+
+  - url: "https://home-assistant.local/lovelace/weather"
+    name: "Weather"
+
+  - url: "http://192.168.1.50:3000/status"
+    name: "Service Status"
+    mode: render  # Override: force headless rendering for this dashboard
